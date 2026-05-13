@@ -1,0 +1,123 @@
+================================================================================
+                    SHIVA KUMAR MENDE
+================================================================================
+Email: mendeshivakumar8@gmail.com
+Phone: 9704355463
+Location: Rangareddy
+LinkedIn: https://www.linkedin.com/in/mende-shiva-kumar
+
+================================================================================
+CAREER OBJECTIVE
+================================================================================
+Motivated aspiring Full Stack Developer with hands-on experience in HTML, CSS, 
+JavaScript, and Python. Currently undergoing Full Stack Web Development training 
+with a focus on building scalable and responsive applications. Skilled in 
+developing end-to-end solutions and integrating APIs. Passionate about learning 
+modern frameworks and delivering user-friendly web experiences.
+
+================================================================================
+EDUCATION
+================================================================================
+
+Class 12 (Commerce Stream)
+New Brilliant Junior College, Kadthal
+Grade: 84%
+Duration: 2021 - 2023
+Location: Kadthal, RangaReddy Dist
+
+Class 10
+Zilla Parishad High School
+Grade: 98%
+Duration: 2020 - 2021
+Location: Ravichedu, Kadthal, RangaReddy Dist
+
+================================================================================
+INTERNSHIP / TRAINING
+================================================================================
+
+Academy For Careers In Technology - By Freshworks
+Duration: 08/2025 - Current
+Responsibilities / Learning:
+  • Front-End Development
+  • Back-End Development
+  • Full Stack Web Development
+
+================================================================================
+SKILLS
+================================================================================
+
+Front-End Technologies:
+  • HTML
+  • CSS
+  • JavaScript
+
+Programming Language:
+  • Python
+
+Database:
+  • SQL
+
+Tools:
+  • VS Code
+
+Soft Skills:
+  • Communication
+  • Team Collaboration
+
+================================================================================
+PROJECTS / PRACTICAL WORK
+================================================================================
+
+Personal Portfolio Website
+  • Developed a fully responsive personal portfolio website to showcase 
+    technical skills and projects
+  • Technologies: HTML, CSS
+  • Tools: VS Code
+
+AI MODEL
+  • Link: https://mshivakumarsk.weebly.com
+  • Reduced driver drowsiness risk by providing real-time alerts hosted 
+    online for demo.
+
+Ecosphere
+  • Link: https://kotanaveen533.github.io/Ecospere_Projecd_1/
+  • Developed a web-based platform for buying and selling household scrap, 
+    digitizing India's recycling supply chain
+  • Enabled users to register as buyers or sellers and efficiently manage 
+    scrap listings
+  • Technologies: HTML, CSS, JAVASCRIPT
+  • Tools: VS Code
+
+================================================================================
+CERTIFICATIONS
+================================================================================
+
+  • Introduction to HTML - Simplilearn, 2025
+  • Introduction to CSS - Simplilearn, 2025
+  • Web Development for Beginners - Simplilearn, 2025
+  • Python Intro Course - Nexademy, 2026
+  • Public Speaking - Simplilearn, 2026
+  • Communication Skills - Simplilearn, 2026
+
+================================================================================
+ACHIEVEMENTS
+================================================================================
+
+  • Successfully completed training in HTML & CSS - Edunet Foundation
+
+================================================================================
+LANGUAGES
+================================================================================
+
+  • English
+  • Hindi
+  • Telugu
+
+================================================================================
+HOBBIES & INTERESTS
+================================================================================
+
+  • Reading About New Technologies
+  • Exploring Innovative Solutions
+
+================================================================================

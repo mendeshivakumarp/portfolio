@@ -278,6 +278,23 @@ const progressObserver = new IntersectionObserver((entries) => {
 progressBars.forEach(bar => progressObserver.observe(bar));
 
 // ========================================
+// DOWNLOAD CV
+// ========================================
+
+function downloadCV() {
+    // Create a link element
+    const link = document.createElement('a');
+    
+    // Download the CV file
+    link.href = 'CV_Shiva_Kumar_Mende.txt';
+    link.download = 'Shiva_Kumar_Mende_CV.txt';
+    
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+
+// ========================================
 // KEYBOARD SHORTCUTS
 // ========================================
 
